@@ -2,6 +2,9 @@
 
 A clean, modern, mobile-first expense tracker built for students managing their monthly pocket money. Track income and daily spending in Indian Rupees (₹), see exactly how much you can safely spend today, and review any day of the month with an interactive calendar.
 
+## 🔗 Live Demo
+[View Live Website](https://student-budget-track-71dm.bolt.host)
+
 ## Features
 
 - **Income & Expense entries** — record pocket money, extra cash, and daily spending with amount, category, optional note, and date.
